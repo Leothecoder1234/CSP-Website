@@ -1,0 +1,79 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+/* Pushes your title and image down so the fixed bar doesn't cover them */
+  padding-top: 85px; 
+  background-color: #f0f8ff; /* Very soft light blue background */
+  color: #0b2545;
+}
+
+/* Top Fixed Horizontal Navigation Bar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0b2545; /* Dark Blue */
+  border-bottom: 4px solid #60a5fa; /* Crisp Light Blue Bottom Border */
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(11, 37, 69, 0.3);
+  z-index: 1000;
+}
+
+.logo {
+  color: #93c5fd; /* Light Blue */
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  border: 1px solid #3b82f6; /* Subtle light-blue border around each link */
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+  background-color: #60a5fa; /* Light Blue fill */
+  color: #0b2545; /* Dark Blue text */
+  border-color: #ffffff;
+}
+
+/* Centers your heading and bubble image */
+.main-header {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.main-header img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: 3px solid #0b2545;
+}
+
+.content {
+  text-align: center;
+  height: 150vh; /* Gives room to test scrolling */
+  padding: 40px 20px;
+}
